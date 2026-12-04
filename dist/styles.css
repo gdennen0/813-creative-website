@@ -14,6 +14,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
 h1 { margin: 0; font-size: clamp(30px, 3.7vw, 42px); font-weight: 400; line-height: 1.21; letter-spacing: -1.3px; }
 .overview p { margin: 27px 0 0; color: #5e5e5e; }
 .section-label { margin: 0 0 20px; font-size: 13px; font-weight: 400; letter-spacing: .04em; }
+.selected-experience { margin-bottom: 64px; }
+.client-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 28px; margin: 0; padding: 0; list-style: none; font-size: 17px; }
 .project-list { border-top: 1px solid #c9c9c9; }
 .project { border-bottom: 1px solid #c9c9c9; }
 .project summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 25px 0; list-style: none; cursor: pointer; font-size: 27px; font-weight: 400; line-height: 1.3; letter-spacing: -.6px; }
@@ -26,6 +28,9 @@ h1 { margin: 0; font-size: clamp(30px, 3.7vw, 42px); font-weight: 400; line-heig
 .project[open] .project-toggle::after { display: none; }
 .project-content { max-width: 760px; padding: 0 0 30px; }
 .project-content p { margin: 0; color: #5e5e5e; }
+.project-content .project-context { margin-bottom: 9px; color: #161616; font-size: 13px; }
+.project-links { display: grid; gap: 9px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.project-links span { margin-left: 4px; }
 .credits-note { max-width: 590px; margin: 22px 0 0; color: #686868; font-size: 13px; }
 .site-footer { margin-top: 90px; padding: 0 0 30px; }
 .email { display: inline-block; font-size: 21px; line-height: 1.5; letter-spacing: -.4px; text-decoration: none; }
@@ -45,6 +50,8 @@ h1 { margin: 0; font-size: clamp(30px, 3.7vw, 42px); font-weight: 400; line-heig
   .overview { padding: 54px 0 60px; }
   h1 { font-size: 30px; letter-spacing: -.8px; }
   .overview p { max-width: 300px; font-size: 15px; margin-top: 23px; }
+  .selected-experience { margin-bottom: 48px; }
+  .client-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px 20px; font-size: 15px; }
   .project summary { font-size: 24px; padding: 24px 0; }
   .site-footer { margin-top: 65px; }
   .email { font-size: 19px; }

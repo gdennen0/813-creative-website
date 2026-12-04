@@ -10,15 +10,19 @@ The previous elaborate draft is archived locally outside this repository. `.open
 
 ## Deployment
 
-Create a separate Render Static Site from this repository, branch `main`, build command `echo "Static files ready"`, publish directory `dist`. Use the existing My Workspace account but keep the service independent from Speed Of Light Labs. Start on the temporary onrender.com address. Public Git URL connections may require Manual Deploy > Deploy latest commit; verify deployment after pushing.
+Production: https://813creative.net/
 
-Staging pages are marked noindex. Only remove the homepage noindex and add canonical/production sitemap after an approved domain launch. No secrets, database, authentication, analytics, or forms are needed. Contact uses mailto:griffin@813creative.net.
+Render: https://eight13-creative-website.onrender.com/
+
+The independent Render Static Site uses branch `main`, build command `echo "Static files ready"`, and publish directory `dist`, in My Workspace. Keep it independent from Speed Of Light Labs. Public Git URL connections may require Manual Deploy > Deploy latest commit; verify deployment after pushing.
+
+The production homepage uses a canonical URL and sitemap for 813creative.net. Privacy and error pages remain noindex. No secrets, database, authentication, analytics, or forms are needed. Contact uses mailto:griffin@813creative.net.
 
 ## Project content and media
 
-Project labels and descriptions were retained from the existing draft: Noah Kahan, Phil Wickham, and Red Bull. Detailed credits and approved photos/video URLs still need confirmation. The initial staging version has text-only expandable rows; there are no invented project photos, placeholder video controls, or concept images presented as client work.
+Selected artist and project credits are supported by completed-work records reviewed privately. Public copy distinguishes artist/project experience from direct client relationships. Never commit invoices, correspondence, internal production documents, or private source links.
 
-Prefer direct official video page links. Third-party photo hotlinks can expire, change, or be blocked; only use stable permitted URLs. Approved photo copies can instead live in dist/assets with this small site. User approval of media rights and project attribution is needed before adding new media.
+Project media uses links to matching official artist or event pages. The site does not copy or hotlink third-party photographs, embed players, or load external tracking scripts. Gallery/video availability remains under each publisher’s control. Only add locally hosted photos after establishing publication rights and credits.
 
 ## DNS and costs
 
